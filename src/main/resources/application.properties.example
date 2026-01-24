@@ -1,0 +1,11 @@
+spring.application.name=sroi
+spring.datasource.url=jdbc:mysql://localhost:3306/sroi_db
+spring.datasource.username=root
+spring.datasource.password=
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+app.jwt.secret=
+app.jwt.expMinutes=240
+
+
+
